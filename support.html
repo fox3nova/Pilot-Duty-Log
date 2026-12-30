@@ -1,6 +1,194 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>使用支援 · Pilot Duty Log</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f4f7fa;color:#142b42;font:17px/1.75 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}header{background:#0a233e;color:white;border-bottom:4px solid #20b7ad}
-.wrap,main,footer{max-width:810px;margin:auto;padding:22px 26px}nav,.brand,.tools{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav{gap:6px}a{color:#006b72;text-underline-offset:4px}header a{color:#e7f3fb;text-decoration:none;padding:5px 10px;border-radius:7px;font-size:15px}a[aria-current=true]{background:#b8f4eb;color:#0a233e}h1{font-size:clamp(32px,7vw,48px);letter-spacing:-.02em;line-height:1.15;margin:38px 0 20px}.tools{color:#b4efea;font-size:15px}.tools a{text-decoration:underline}.brand{display:inline-flex;gap:10px;letter-spacing:.02em}.mark{font-size:26px;color:#76e4d7;transform:rotate(-20deg)}section{display:grid;grid-template-columns:36px 1fr;gap:10px;padding:24px 0;border-bottom:1px solid #ccdbe5}h2{font-size:21px;line-height:1.4;margin:0 0 8px}p{margin:0;color:#30475d}small{color:#007577;font:600 14px/2 ui-monospace,monospace}footer{padding-bottom:42px}footer p{margin-top:24px;font-size:14px}a:hover{text-decoration:underline}@media(max-width:460px){.wrap,main,footer{padding:20px}section{grid-template-columns:24px 1fr}h1{margin-top:24px}nav a{font-size:14px}}@media print{nav{display:none}section{break-inside:avoid}}
-</style></head>
-<body><header><div class="wrap"><div class="tools"><strong class="brand"><span aria-hidden="true" class="mark">✈︎</span>Pilot Duty Log</strong><nav><a lang="zh-Hant" href="support.html" aria-current="true">繁體中文</a><a lang="zh-Hans" href="support-zh-Hans.html" aria-current="false">简体中文</a><a lang="en-US" href="support-en-US.html" aria-current="false">English</a></nav></div><h1>使用支援</h1><div class="tools"><span>更新日期 2026 年 12 月 29 日</span><a href="privacy.html">隱私權政策 ↗</a></div></div></header>
-<main><section><small aria-hidden="true">01</small><div><h2>從第一筆航班開始</h2><p>在「新增紀錄」選擇飛行，填妥日期、起降機場、機號、CM1 和 CM2，再輸入實際 OUT、OFF、ON、IN 時間。儲存後到航誌查看這筆飛行。</p></div></section><section><small aria-hidden="true">02</small><div><h2>航班怎麼沒計入時數？</h2><p>先確認這筆紀錄是否仍為草稿。補齊缺少的欄位，確認實際時間順序與跨日日期，再檢查分析的日期範圍和篩選條件。預排時間和實際時間分開記錄。</p></div></section><section><small aria-hidden="true">03</small><div><h2>匯入班表時有異動</h2><p>匯入支援的 eCrew JSON，或授權讀取選定的行事曆。先逐筆比較新增與變更項目，只套用已確認的異動。若不想開放行事曆，仍可手動輸入。</p></div></section><section><small aria-hidden="true">04</small><div><h2>兩台裝置的航誌不同</h2><p>先保留兩份資料。在選單的 iCloud 同步畫面查看衝突，分別匯出並比對兩個版本，再選擇要同步的版本。還原前也請另存一份目前的航誌。</p></div></section><section><small aria-hidden="true">05</small><div><h2>需要協助時</h2><p>請提供裝置型號、系統與 App 版本，以及重現步驟。請用虛構資料說明，勿寄送完整航誌、班表、組員姓名、員工編號或配對碼。執勤安排請以正式班表及公司規定為準。</p></div></section></main><footer><h2>聯絡我們</h2><a href="mailto:fox3nova@gmail.com">fox3nova@gmail.com</a><p>© 2026 Novafly · Pilot Duty Log 1.0.0</p></footer></body></html>
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#02091b"><title>Support · Pilot Duty Log</title>
+<link rel="icon" href="logbook.webp">
+<link rel="canonical" href="https://fox3nova.github.io/Pilot-Duty-Log/support.html">
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--ice:#87e6ff;--line:#253b55;--muted:#b6c9dc;background:#050f20;color:#f5f9ff;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
+body,h1,h2,p{margin:0}a{color:var(--ice);text-underline-offset:.24em;text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #ffda91;outline-offset:4px}
+svg{width:22px;height:22px;flex:none;display:block}
+.wrap{width:min(1080px,90%);margin:auto}
+.hero{position:relative;isolation:isolate;background:#02091b;padding-bottom:110px}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#050f20,transparent 19%),linear-gradient(90deg,#02091ba6,transparent 70%),url('night-flight.webp') center 50%/cover}
+header,nav,.brand,.mail,footer,summary,.search,.result{display:flex;align-items:center}
+header,footer,.result{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid #abcfff2e;gap:16px}
+.brand{font-size:21px;letter-spacing:-.035em;gap:12px;font-weight:690}
+.brand img{border-radius:23%;box-shadow:0 0 0 1px #beeaff52}
+nav{gap:20px}nav a{font-size:15px;color:#d9e7f4;padding:7px 0;border-bottom:2px solid transparent}
+[aria-current]{color:var(--ice);border-color:currentColor;font-weight:600}
+h1{font-size:clamp(36px,5.1vw,60px);line-height:1.15;letter-spacing:-.04em;margin:53px 0 26px;font-weight:720;text-wrap:balance;text-shadow:0 1px 12px #010b24}
+.search{max-width:495px;gap:12px;padding:0 18px;border:1px solid #a2c4e5;border-radius:16px;background:#f2f8ff;color:#334f6a;box-shadow:0 6px 26px #00123144}
+.search:focus-within{outline:3px solid var(--ice);outline-offset:4px}
+input{width:100%;min-width:0;border:0;outline:0!important;color:#061435;background:none;font:inherit;padding:15px 0;color-scheme:light}
+input::placeholder{color:#455c72;opacity:1}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,32%);gap:7%;align-items:start;padding:18px 0 64px}
+h2{font-size:24px;letter-spacing:-.025em;line-height:1.35} .result{margin-bottom:15px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;gap:16px;font-weight:555;line-height:1.55;padding:19px 2px}
+summary::-webkit-details-marker{display:none}
+summary svg{color:var(--ice)}summary svg:last-child{margin-left:auto;width:18px;color:var(--muted);transition:transform .18s}
+summary:hover,details[open] summary{color:var(--ice)}
+details[open] summary svg:last-child{transform:rotate(180deg)}
+details p,.empty,aside p{color:var(--muted);font-size:16px;line-height:1.8}
+details p{padding:0 25px 22px 40px}
+aside{background:linear-gradient(140deg,#122b48,#0b1b31);border:1px solid #284460;border-radius:22px;padding:27px}
+aside>svg{color:var(--ice);width:30px;height:30px;margin-bottom:22px}
+aside h2{font-size:22px}aside p{margin-top:12px}
+.mail{gap:10px;margin-top:19px;font-weight:620;letter-spacing:-.01em;overflow-wrap:anywhere}
+.mail svg{width:18px}aside .note{padding-top:16px;border-top:1px solid #38506a;font-size:14px;margin-top:20px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;gap:16px;color:var(--muted);flex-wrap:wrap}footer a{white-space:nowrap}
+[hidden],html.auto[lang="zh-Hant"] article:not(#zh-Hant),html.auto[lang="en-US"] article:not(#en-US),html.auto[lang="zh-Hans"] article:not(#zh-Hans){display:none!important}
+@media(min-width:1700px){.hero:before{background-size:100% 100%,100% 100%,1660px auto;background-repeat:no-repeat;mask-image:linear-gradient(90deg,transparent,black calc(50% - 650px),black calc(50% + 650px),transparent)}}
+@media(max-width:970px){main{gap:4%}aside{padding:20px}.search{max-width:55%}.hero:before{background-position:50% 46%}}
+@media(max-width:760px){header{padding:17px 0;flex-wrap:wrap;gap:8px}.brand{font-size:18px;gap:9px}.brand img{width:36px;height:36px}nav{gap:16px}nav a{font-size:14px}main{display:block;padding:12px 0 38px}aside{margin-top:34px;padding:23px}summary{font-size:16px;gap:11px;padding:17px 0}details p{padding:0 0 20px 33px}h2{font-size:22px}.hero:before{background:linear-gradient(0deg,#050f20,transparent 19%),linear-gradient(90deg,#02091b88,transparent 70%),url('night-flight.webp') 73% 45%/cover}.hero{padding-bottom:68px}.search{max-width:100%;font-size:16px;padding:0 13px;gap:8px}input{padding:12px 0}h1{margin:68px 0 20px;font-size:34px}footer{display:grid;gap:10px}}
+@media(max-width:490px){header{display:block;border:none}nav{margin-top:10px;gap:20px}nav a{padding:5px 0}.hero:before{background-position:50%,50%,89% 38%}.hero{padding-bottom:45px}h1{margin:91px 0 16px;font-size:clamp(28px,8.4vw,36px)}.brand{font-size:19px}.result{margin-bottom:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>
+function resolveLocale(value){
+ const code=(value||'').toLowerCase().replaceAll('_','-')
+ if(/^en(-|$)/.test(code))return 'en-US'
+ if(!/^zh(-|$)/.test(code))return ''
+ if(code.includes('-hans'))return 'zh-Hans'
+ if(/-(hant|tw|mo|hk)(-|$)/.test(code))return 'zh-Hant'
+ return 'zh-Hans'
+}
+const lang=resolveLocale(new URLSearchParams(location.search).get('lang'))||
+ (navigator.languages||[navigator.language]).map(resolveLocale).find(Boolean)||'en-US'
+document.documentElement.lang=lang
+document.documentElement.classList.add("auto")
+</script>
+<noscript><style>.search{display:none}article{display:block!important}</style></noscript>
+</head><body>
+<article id="zh-Hant" lang="zh-Hant" data-title="使用支援">
+<div class="hero"><div class="wrap">
+<header><div class="brand"><img alt="" width="43" height="43" src="logbook.webp">Pilot Duty Log</div>
+<nav aria-label="語言"><a href="?lang=zh-Hant#zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a><a href="?lang=zh-Hans#zh-Hans" lang="zh-Hans">简体中文</a><a href="?lang=en-US#en-US" lang="en-US">English</a></nav></header>
+<h1>需要什麼協助？</h1>
+<label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input type="search" id="search-zh-Hant" autocomplete="off" aria-label="搜尋改班、備份等問題" placeholder="搜尋改班、備份等問題"></label>
+</div></div>
+<main class="wrap"><section><div class="result"><h2>常見問題</h2><span role="status"></span></div>
+<details data-tags="新增 航班"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>怎麼記下第一趟飛行？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>打開「新增紀錄」，選「飛行」。填入日期、起降機場、機號、CM1 和 CM2，再依序輸入實際離位（OUT）、起飛（OFF）、落地（ON）和到位（IN）時間。儲存後，到航誌查看這一班。</p></details>
+<details data-tags="班表 調班 匯入 排班"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></svg>改班後，會蓋掉我記好的實際時間嗎？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>匯入支援的 eCrew 班表 JSON 檔，先比對新舊時間。只勾選需要更新的預排欄位，已填的實際時間會保留。也可以授權讀取指定的行事曆，或直接手動輸入。</p></details>
+<details data-tags="跨夜 時差 local 跨天"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>跨日航班的日期怎麼看？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>先看航班卡上的 UTC，再看下方的當地時間（LT）。例如 27 日 22:10 UTC 從吉隆坡離位、28 日 02:45 UTC 在桃園到位，換成當地時間都是 28 日。核對四個實際時刻時，請先確認你正在用哪個時區。</p></details>
+<details data-tags="統計 累計 analyze 飛行時間"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg>為什麼這一班沒算進總時數？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>先看這筆是不是草稿。補齊缺漏的欄位，核對實際時間的先後順序及跨日日期，再檢查「分析」中的日期範圍和篩選條件。若查看 7 天飛行時數，只有確認為 Single Crew 的飛行才會計入。</p></details>
+<details data-tags="SIM FFS"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>模擬機上完課，怎麼計入訓練時數？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>打開班表裡的模擬機勤務，確認排定的起訖時間正確，再確認完成。訓練時數與飛行時數分開統計。</p></details>
+<details data-tags="衝突 iPad iPhone"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>兩台裝置的航誌不同，該保留哪一份？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>先保留兩份。到選單的「iCloud 同步」查看衝突，分別匯出兩個版本，比對最近新增和修改的航班。確認哪一份完整後，再選擇要同步的版本。若兩份各有需要的紀錄，請先停止覆寫並聯絡我們。</p></details>
+<details data-tags="復原 匯出 檔案 換機"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h2"/><path d="M20 8v11a2 2 0 0 1-2 2h-2"/><path d="m9 15 3-3 3 3"/><path d="M12 12v9"/></svg>換手機前，怎麼備份和還原？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>到「備份與還原」立即備份，另存一份完整航誌到新裝置能讀取的位置。還原前先備份新裝置目前的資料，再核對要還原的版本。自動備份的頻率、保留份數和 iCloud Drive 副本都能分別設定。</p></details>
+<p class="empty" hidden>找不到相符的問題。換個關鍵字，或直接來信。</p></section>
+<aside><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg><h2>想直接問我們？</h2><p>請告訴我們你用的裝置、系統與 App 版本，以及在哪一步遇到問題。</p>
+<a class="mail" href="mailto:fox3nova@gmail.com?subject=Pilot%20Duty%20Log%20%7C%20zh-Hant"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>fox3nova@gmail.com</a>
+<p class="note">請用虛構資料舉例。不要寄出航誌、班表、組員姓名、員工編號或配對碼。</p></aside></main>
+<footer class="wrap"><span>© 2026 Novafly</span><span>執勤請以正式班表與公司規定為準。</span><a href="privacy.html">隱私權政策</a></footer>
+</article>
+<article id="zh-Hans" lang="zh-Hans" data-title="使用支持">
+<div class="hero"><div class="wrap">
+<header><div class="brand"><img alt="" width="43" height="43" src="logbook.webp">Pilot Duty Log</div>
+<nav aria-label="语言"><a href="?lang=zh-Hant#zh-Hant" lang="zh-Hant">繁體中文</a><a href="?lang=zh-Hans#zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a><a href="?lang=en-US#en-US" lang="en-US">English</a></nav></header>
+<h1>需要什么帮助？</h1>
+<label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input type="search" id="search-zh-Hans" autocomplete="off" aria-label="搜索调班、备份等问题" placeholder="搜索调班、备份等问题"></label>
+</div></div>
+<main class="wrap"><section><div class="result"><h2>常见问题</h2><span role="status"></span></div>
+<details data-tags="新增 航班"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>如何记录第一次飞行？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>打开“新增记录”，选择“飞行”。填写日期、起降机场、飞机编号、CM1 和 CM2，再依次输入实际 OUT、OFF、ON 和 IN 时间。保存后，在飞行日志中查看这次飞行。</p></details>
+<details data-tags="班表 改班 排班 导入"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></svg>调班后会覆盖已记录的实际时间吗？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>导入支持的 eCrew 排班 JSON 文件，先比较调整前后的时间。只勾选需要更新的计划字段，已填的实际时间会保留。也可以授权读取指定的日历，或直接手动输入。</p></details>
+<details data-tags="跨日 时差 local 跨天"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>跨夜航班的日期怎么看？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>先看航班卡片上的 UTC，再看下方的当地时间（LT）。比如 27 日 22:10 UTC 从吉隆坡出发，28 日 02:45 UTC 到达桃园，换成当地时间都是 28 日。核对四个实际时间时，先确认使用的时区。</p></details>
+<details data-tags="统计 累计 analyze 小时 飞行时间"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg>为什么这趟航班没计入总时长？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>先看记录是否还是草稿。补齐缺少的字段，核对实际时间的先后顺序和跨夜日期，再检查“分析”里的日期范围和筛选条件。查看 7 天飞行时间时，只有确认为 Single Crew 的飞行才会计入。</p></details>
+<details data-tags="SIM FFS"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>模拟机课程结束后，怎么计入训练时间？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>打开排班里的模拟机任务，核对计划开始和结束时间，再确认完成。训练时间和飞行时间分开统计。</p></details>
+<details data-tags="冲突 iPad iPhone"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>两台设备的飞行日志不同，该保留哪一份？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>先保留两份。在菜单的“iCloud 同步”中查看冲突，分别导出两个版本，比较最近新增和修改的航班。确认哪一份完整后，再选择要同步的版本。如果两份各有需要保留的记录，请先停止覆盖并联系我们。</p></details>
+<details data-tags="还原 导出 文件 换机"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h2"/><path d="M20 8v11a2 2 0 0 1-2 2h-2"/><path d="m9 15 3-3 3 3"/><path d="M12 12v9"/></svg>换手机前，如何备份和恢复？<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>打开“备份与恢复”，立即备份。另存一份完整日志到新设备可以读取的位置。恢复前先备份新设备上的现有数据，再核对要恢复的版本。自动备份频率、保留份数和 iCloud 云盘副本都可以单独设置。</p></details>
+<p class="empty" hidden>没有找到匹配的问题。换个关键词，或直接给我们发邮件。</p></section>
+<aside><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg><h2>想直接联系我们？</h2><p>请告诉我们你的设备型号、系统和 App 版本，以及在哪一步遇到了问题。</p>
+<a class="mail" href="mailto:fox3nova@gmail.com?subject=Pilot%20Duty%20Log%20%7C%20zh-Hans"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>fox3nova@gmail.com</a>
+<p class="note">请用虚构数据举例。不要发送飞行日志、排班表、机组姓名、员工编号或配对码。</p></aside></main>
+<footer class="wrap"><span>© 2026 Novafly</span><span>请以正式排班和公司规定为准。</span><a href="privacy-zh-Hans.html">隐私政策</a></footer>
+</article>
+<article id="en-US" lang="en-US" data-title="Support">
+<div class="hero"><div class="wrap">
+<header><div class="brand"><img alt="" width="43" height="43" src="logbook.webp">Pilot Duty Log</div>
+<nav aria-label="Language"><a href="?lang=zh-Hant#zh-Hant" lang="zh-Hant">繁體中文</a><a href="?lang=zh-Hans#zh-Hans" lang="zh-Hans">简体中文</a><a href="?lang=en-US#en-US" lang="en-US" aria-current="page">English</a></nav></header>
+<h1>How can we help?</h1>
+<label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input type="search" id="search-en-US" autocomplete="off" aria-label="Search rosters or backups" placeholder="Search rosters or backups"></label>
+</div></div>
+<main class="wrap"><section><div class="result"><h2>Common questions</h2><span role="status"></span></div>
+<details data-tags="new record aircraft"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>How do I log my first flight?<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Open New Entry and choose Flight. Enter the date, departure and arrival airports, aircraft number, CM1 and CM2. Add actual OUT, OFF, ON and IN times in order. Save, then open Logbook to find your flight.</p></details>
+<details data-tags="schedule changes plan rosters"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></svg>Will a roster change overwrite my actual times?<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>When you import a supported eCrew JSON file, compare the old and new times. Select only the scheduled fields you want to update. Your actuals stay in place. You can also import from a calendar you choose or enter duties manually.</p></details>
+<details data-tags="midnight day timezone"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>Which date should I check on an overnight flight?<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Read UTC on the flight card, then compare the local times (LT) underneath. For example, leaving Kuala Lumpur at 22:10 UTC on the 27th and arriving in Taoyuan at 02:45 UTC on the 28th both happen on the 28th locally. Check the time zone before reviewing your four actual times.</p></details>
+<details data-tags="hours statistics limits"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg>Why is a flight missing from my totals?<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Check if the entry is still a draft. Fill in any missing fields and check the order and dates of your actual times. In Analyze, check the date range and filters. The seven-day flight time total includes only flights confirmed as Single Crew.</p></details>
+<details data-tags="sim FFS"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>How do I count a simulator session?<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Open the simulator duty in Plan. Check the scheduled start and end times, then confirm completion. Training time is tracked separately from flight time.</p></details>
+<details data-tags="iPad iPhone restore"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>My devices show different logbooks. Which one do I keep?<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Keep both for now. Open iCloud Sync in Menu and review the conflict. Export each version and compare recent additions and edits before choosing which one to sync. If each copy has flights you need, stop before overwriting either and contact us.</p></details>
+<details data-tags="backups export transfer phone"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h2"/><path d="M20 8v11a2 2 0 0 1-2 2h-2"/><path d="m9 15 3-3 3 3"/><path d="M12 12v9"/></svg>How do I move my logbook to a new device?<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>In Backup & Restore, make a backup and save a full copy somewhere your new device can access. Back up any existing data on the new device before restoring and check the version you’re about to use. You can adjust backup frequency, retention and iCloud Drive copies independently.</p></details>
+<p class="empty" hidden>No matching questions. Try a different word or email us.</p></section>
+<aside><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg><h2>Need a hand?</h2><p>Tell us your device model, OS and app versions, and what you did just before the problem appeared.</p>
+<a class="mail" href="mailto:fox3nova@gmail.com?subject=Pilot%20Duty%20Log%20%7C%20en-US"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>fox3nova@gmail.com</a>
+<p class="note">Use made-up examples. Please leave out logbooks, rosters, crew names, employee IDs and pairing codes.</p></aside></main>
+<footer class="wrap"><span>© 2026 Novafly</span><span>Always follow your official roster and company procedures.</span><a href="privacy-en-US.html">Privacy policy</a></footer>
+</article>
+<script>
+const page=document.getElementById(lang)
+document.querySelectorAll('article').forEach(x=>x.hidden=x!==page)
+document.title=page.dataset.title+' · Pilot Duty Log'
+const input=page.querySelector('input'), questions=[...page.querySelectorAll('details')]
+function filter(){
+ const terms=input.value.trim().toLowerCase().split(/\s+/).filter(Boolean)
+ let count=0
+ for(const q of questions){
+  const full=(q.textContent+' '+q.dataset.tags).toLowerCase()
+  q.hidden=!terms.every(t=>full.includes(t))
+  if(!q.hidden)count++
+ }
+ const empty=page.querySelector('.empty')
+ empty.hidden=count!==0
+ page.querySelector('[role=status]').textContent=terms.length?(count?count+' / '+questions.length:'0 / '+questions.length):''
+}
+input.addEventListener('input',filter)
+window.addEventListener('pageshow',filter)
+</script>
+<!-- Lucide icons
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ -->
+</body></html>
